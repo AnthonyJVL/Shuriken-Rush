@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+
+# Installed dependencies
+vcpkg_installed/
+
+# Backup folders
+ShurikenRush_Backup_*/
+
+# Saved game data
+highscore.txt
+progress.txt
+settings.txt
